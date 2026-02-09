@@ -4,8 +4,84 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "f951894ee7334ac4a0e4371d7c1ad0b1",
+    "content-hash": "d0e6c663163c27f730f7a3e6306d0b01",
     "packages": [
+        {
+            "name": "altwaireb/laravel-world",
+            "version": "v1.1.0",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/altwaireb/laravel-world.git",
+                "reference": "1ebd46ef61f79dc0a4c636e9042ea3d9bd8c00e6"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/altwaireb/laravel-world/zipball/1ebd46ef61f79dc0a4c636e9042ea3d9bd8c00e6",
+                "reference": "1ebd46ef61f79dc0a4c636e9042ea3d9bd8c00e6",
+                "shasum": ""
+            },
+            "require": {
+                "illuminate/contracts": "^12.0||^11.0||^10.0",
+                "php": "^8.2",
+                "spatie/laravel-package-tools": "^1.16"
+            },
+            "require-dev": {
+                "laravel/pint": "^1.14",
+                "nunomaduro/collision": "^8.1.1||^7.10.0||^8.0",
+                "orchestra/testbench": "^10.0||^9.0||^8.22.0",
+                "pestphp/pest": "^2.34.7||^3.8.2",
+                "pestphp/pest-plugin-arch": "^2.7||^3.0",
+                "pestphp/pest-plugin-laravel": "^2.3||^3.2"
+            },
+            "type": "library",
+            "extra": {
+                "laravel": {
+                    "aliases": {
+                        "World": "Altwaireb\\World\\Facades\\World"
+                    },
+                    "providers": [
+                        "Altwaireb\\World\\WorldServiceProvider"
+                    ]
+                }
+            },
+            "autoload": {
+                "psr-4": {
+                    "Altwaireb\\World\\": "src/",
+                    "Altwaireb\\World\\Database\\Seeders\\": "database/seeders/"
+                }
+            },
+            "notification-url": "https://packagist.org/downloads/",
+            "license": [
+                "MIT"
+            ],
+            "authors": [
+                {
+                    "name": "Abdulmajeed Altwaireb",
+                    "email": "altwaireb@gmail.com",
+                    "role": "Developer"
+                }
+            ],
+            "description": "Laravel World, Countries States Cities DB Migration & Seeder",
+            "homepage": "https://github.com/altwaireb/laravel-world",
+            "keywords": [
+                "Laravel-World",
+                "cities",
+                "countries",
+                "laravel",
+                "states"
+            ],
+            "support": {
+                "issues": "https://github.com/altwaireb/laravel-world/issues",
+                "source": "https://github.com/altwaireb/laravel-world/tree/v1.1.0"
+            },
+            "funding": [
+                {
+                    "url": "https://github.com/Altwaireb",
+                    "type": "github"
+                }
+            ],
+            "time": "2025-09-23T21:19:08+00:00"
+        },
         {
             "name": "anourvalar/eloquent-serialize",
             "version": "1.3.5",
